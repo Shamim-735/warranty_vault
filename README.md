@@ -8,6 +8,16 @@
 
 Cross-platform Flutter app (Android, iOS, Web, Windows, macOS, Linux) with local persistence — runs directly in **Android Studio** with zero Docker or database server setup.
 
+## App Preview
+
+<p align="center">
+  <img src="assets/showcase/warranty_vault_showcase_1.png" alt="WarrantyVault dashboard, OCR, and calendar preview" width="900" />
+</p>
+
+<p align="center">
+  <img src="assets/showcase/warranty_vault_showcase_3.png" alt="WarrantyVault timeline, themes, and security preview" width="900" />
+</p>
+
 ## Quick Start in Android Studio
 
 1. Open the `warranty_vault_flutter` folder in **Android Studio**.

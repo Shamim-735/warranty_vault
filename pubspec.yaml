@@ -1,0 +1,45 @@
+name: warranty_vault
+description: WarrantyVault — Personal and family digital ownership, receipt, warranty, and repair history manager.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  file_picker: ^10.1.0
+  google_mlkit_text_recognition: ^1.0.3
+  image_picker: ^1.1.2
+  intl: ^0.20.2
+  local_auth: ^3.0.0
+  open_filex: ^4.7.0
+  path_provider: ^2.1.5
+  shared_preferences: ^2.3.5
+  uuid: ^4.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon_full.png"
+  adaptive_icon_background: "#08090C"
+  adaptive_icon_foreground: "assets/icon/app_icon_full.png"
+  remove_alpha_ios: true
+  web:
+    generate: true
+    image_path: "assets/icon/app_icon.png"
+    background_color: "#08090C"
+    theme_color: "#08090C"

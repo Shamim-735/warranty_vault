@@ -1,4 +1,8 @@
-# WarrantyVault (Flutter Cross-Platform)
+<div align="center">
+  <img src="assets/icon/app_icon.png" alt="WarrantyVault app icon" width="180" />
+
+# WarrantyVault
+</div>
 
 **Your Purchases. Your Documents. Your Protection.**
 
